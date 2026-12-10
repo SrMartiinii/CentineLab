@@ -4,10 +4,19 @@
 > en analíticas de sangre y notifica automáticamente al personal sanitario
 > asignado al paciente.
 
-![status](https://img.shields.io/badge/status-en_desarrollo-yellow)
+![status](https://img.shields.io/badge/status-MVP_backend-blue)
 ![python](https://img.shields.io/badge/python-3.12-blue)
 ![fastapi](https://img.shields.io/badge/FastAPI-0.115-009688)
 [![tests](https://github.com/SrMartiinii/CentineLab/actions/workflows/tests.yml/badge.svg)](https://github.com/SrMartiinii/CentineLab/actions/workflows/tests.yml)
+
+---
+
+> **Dos versiones del mismo problema.** CentineLab es la versión en Python
+> (FastAPI + PostgreSQL), centrada en la notificación al personal asignado.
+> [BioTrace](https://github.com/SrMartiinii/biotrace-api) resuelve la misma
+> detección de valores críticos en Java (Spring Boot + MySQL), con
+> autenticación JWT por roles y [frontend en React](https://github.com/SrMartiinii/biotrace-web).
+> Comparar las dos es la mejor forma de ver cómo cambia el diseño según el stack.
 
 ---
 
@@ -143,7 +152,10 @@ Cobertura actual centrada en:
 - Flujo completo HTTP: crear recurso → registrar resultado → verificar
   que la alerta aparece en la respuesta y en `GET /alertas`.
 
-## Estado del proyecto
+## Estado y hoja de ruta
+
+El MVP de backend está completo: motor de alertas y notificaciones funcionando, con tests en CI.
+Lo que sigue es lo que haría falta para llevarlo a un hospital real:
 
 | Fase                                                     | Estado        |
 | -------------------------------------------------------- | ------------- |
